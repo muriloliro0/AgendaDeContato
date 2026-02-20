@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contatos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="crystal-container">
+        <button id="btn-tema" class="tema-toggle">🌙 Modo Escuro</button>
+
+        <header>
+            <h1>Agenda de Contatos</h1>
+            <p>Total de contatos: <span id="total-contatos">0</span></p>
+        </header>
+
+        <section class="form-section">
+            <input type="text" id="filtro" placeholder="Filtrar por nome...">
+            
+            <div class="input-group">
+                <input type="text" id="nome" placeholder="Nome">
+                <input type="email" id="email" placeholder="E-mail">
+                <input type="tel" id="telefone" placeholder="Telefone">
+                <button id="btn-salvar">Cadastrar</button>
+            </div>
+        </section>
+
+        <section class="table-section">
+            <table id="tabela-contatos">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>Telefone</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-contatos"></tbody>
+            </table>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
